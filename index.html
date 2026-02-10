@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="https://lucide.dev/icons/heart-handshake.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BEING IN LOVE - Workshop by LyDaPotato</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Dancing+Script:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              heading: ['"Playfair Display"', 'serif'],
+              body: ['"Montserrat"', 'sans-serif'],
+              handwriting: ['"Dancing Script"', 'cursive'],
+              script: ['"Ballet"', 'cursive'],
+            },
+            colors: {
+              mystic: {
+                950: '#0f0202', // Almost black red
+                900: '#1a0505', // Deep blood red/black
+                800: '#2d0a0a',
+                red: '#661010',
+                bright: '#ff1f1f',
+                gold: '#d4af37',
+              },
+              paper: {
+                light: '#fdfbf7',
+                DEFAULT: '#f4f1ea',
+                dark: '#e6e0d4',
+              }
+            },
+            backgroundImage: {
+              'paper-texture': "url('https://www.transparenttextures.com/patterns/black-linen.png')",
+              'crumpled-paper': "url('https://www.transparenttextures.com/patterns/cream-paper.png')",
+            },
+            animation: {
+              'pulse-slow': 'pulse 6s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'float': 'float 6s ease-in-out infinite',
+            },
+            keyframes: {
+              float: {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-10px)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #050101;
+        color: #e5e5e5;
+        font-family: "Montserrat", sans-serif;
+      }
+      .text-glow {
+        text-shadow: 0 0 15px rgba(220, 38, 38, 0.4);
+      }
+      .gold-glow {
+        text-shadow: 0 0 10px rgba(212, 175, 55, 0.4);
+      }
+      /* Custom scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #0f0202;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #2d0a0a;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #661010;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "vite": "https://esm.sh/vite@^7.3.1",
+    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.1.4"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
